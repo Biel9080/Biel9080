@@ -2,6 +2,12 @@
   <img src="banner.jpg.jfif" width="100%" alt="Profile Banner">
 </p>
 
+<p align="center">
+  <a href="https://biel9080.github.io/Portifolio/">
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-View%20Website-b69a61?style=for-the-badge&logo=github&logoColor=white" alt="Visit My Portfolio">
+  </a>
+</p>
+
 # Hello! I'm Ítalo Gabriel 👋
 
 🎓 Computer Science Student at UDF.
